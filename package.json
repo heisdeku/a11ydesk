@@ -1,0 +1,58 @@
+{
+  "name": "a11ydesk",
+  "version": "0.1.0",
+  "description": "Accessibility design desk — multi-environment site scans, deduped WCAG findings, per-issue screenshots, and client-ready Markdown + Word reports.",
+  "type": "module",
+  "bin": {
+    "a11ydesk": "./bin/a11ydesk.js"
+  },
+  "exports": {
+    ".": "./src/index.mjs",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "bin",
+    "src",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "a11ydesk": "node bin/a11ydesk.js",
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "accessibility",
+    "a11y",
+    "wcag",
+    "pa11y",
+    "axe",
+    "design-system",
+    "contrast",
+    "report",
+    "docx",
+    "cli"
+  ],
+  "author": "heisdeku",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/heisdeku/a11ydesk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/heisdeku/a11ydesk/issues"
+  },
+  "homepage": "https://github.com/heisdeku/a11ydesk#readme",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "docx": "^9.7.1",
+    "pa11y": "^8.0.0",
+    "pa11y-ci": "^4.1.1",
+    "puppeteer": "^24.0.0"
+  },
+  "optionalDependencies": {
+    "@sanity/client": "^7.0.0"
+  }
+}

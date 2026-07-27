@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+*.log
+.pa11yci.*.generated.json
+a11y-report*.json
+a11y-reports/
+a11y-visual/
+dist/
+.npm/
+*.tgz
